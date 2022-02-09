@@ -2,9 +2,9 @@
 # Introduction
 This is my first Repository made for Education purpose.  
 Please stay connected to find out more.
-# About Repository
+## About Repository
 Something abut why and when this was created.
-# About Me
+## About Me
 ___
 Hello Friends,  
 Nikhil Gupta here, Explaining how to make a new wiki page for a GitHub repository,  
